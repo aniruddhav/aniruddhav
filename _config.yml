@@ -1,0 +1,28 @@
+title: Aniruddhav Vaidya
+tagline: Software Engineer · Systems Thinker · AI Explorer
+description: Backend & Distributed Systems | Agentic AI | AI Runtimes & Harnesses | Market Data Systems
+github_username: aniruddhav
+linkedin_username: aniruddhav
+
+# GitHub Pages Theme Configuration
+# Supported themes on GitHub Pages out-of-the-box:
+# - jekyll-theme-minimal (Clean, responsive sidebar layout)
+# - jekyll-theme-cayman (Vibrant top banner gradient)
+# - jekyll-theme-midnight (Dark theme)
+# - jekyll-theme-primer (Official GitHub style theme)
+# - jekyll-theme-architect (Technical/deconstruct layout)
+theme: jekyll-theme-minimal
+
+# Markdown Processor & Code Syntax Highlighting
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+# Built-in GitHub Pages Plugins for SEO & RSS
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
